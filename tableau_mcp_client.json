@@ -1,0 +1,16 @@
+{
+  "client_id": "https://dxxxxxxxx.cloudfront.net/tableau-mcp-client.json",
+  "client_name": "Tableau MCP Python PoC",
+  "client_uri": "https://dxxxxxxxx.cloudfront.net",
+  "redirect_uris": [
+    "http://localhost:3030/callback"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none"
+}
