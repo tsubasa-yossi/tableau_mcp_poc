@@ -1,7 +1,6 @@
 {
   "client_id": "https://raw.githubusercontent.com/tsubasa-yossi/tableau_mcp_poc/refs/heads/main/tableau_mcp_client.json",
   "client_name": "Tableau MCP Python PoC",
-  "client_uri": "https://raw.githubusercontent.com",
   "redirect_uris": [
     "http://localhost:3030/callback"
   ],
