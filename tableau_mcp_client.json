@@ -2,7 +2,7 @@
   "client_id": "https://raw.githubusercontent.com/tsubasa-yossi/tableau_mcp_poc/refs/heads/main/tableau_mcp_client.json",
   "client_name": "Tableau MCP Python PoC",
   "redirect_uris": [
-    "https://7g1kv8rth1.execute-api.ap-northeast-1.amazonaws.com/oauth/callback"
+    "http://localhost:8000/oauth/callback"
   ],
   "grant_types": [
     "authorization_code",
